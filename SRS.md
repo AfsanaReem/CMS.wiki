@@ -1,1 +1,1 @@
-![CSE327_Requirements_Specification_layout.pdf](CSE327_Requirements_Specification_layout.pdf)
+[link text](CSE327_Requirements_Specification_layout.pdf "ALT TEXT")
