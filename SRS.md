@@ -1,1 +1,1 @@
-[link text](CSE327_Requirements_Specification_layout.pdf "ALT TEXT")
+[link text](https://github.com/AfsanaReem/CMS-Campus-Management-System.wiki.git "ALT TEXT")
