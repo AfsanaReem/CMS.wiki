@@ -1,1 +1,1 @@
-[link text](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/CSE327_Requirements_Specification_layout.pdf "")
+[](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/CSE327_Requirements_Specification_layout.pdf "")
