@@ -1,1 +1,1 @@
-(https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/CSE327_Requirements_Specification_layout.pdf "")
+[SRS](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/CSE327_Requirements_Specification_layout.pdf "SRS")
