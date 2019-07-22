@@ -10,7 +10,7 @@ Date/Location: 21-July-2019 at 5.30PM in Study Hall
 
 *	We are going to assign tasks individually among the members. 
 
-Decisions Needed
+**Decisions Needed**
 
 ================
 
@@ -21,7 +21,7 @@ Decisions Needed
 *	Decision about the Unit Testing Tools that the team will use in the project.
 
 
-General Items
+**General Items**
 
 =============
 
