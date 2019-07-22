@@ -1,1 +1,1 @@
-Meeting Agenda 1
+* [Meeting Agenda 1](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/CSE327_Meeting_Agenda_1%20.docx)
