@@ -1,6 +1,6 @@
 **Meeting Agenda**
 
-**Date/Location**: 09-July-2019 at 4.30PM in Study Hall
+Date/Location: 09-July-2019 at 4.30PM in Study Hall
 
 **Information Updates/Reminders**
 
