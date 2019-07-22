@@ -1,8 +1,8 @@
-Meeting Agenda
+**Meeting Agenda**
 
-Date/Location: 09-July-2019 at 4.30PM in Study Hall
+**Date/Location**: 09-July-2019 at 4.30PM in Study Hall
 
-Information Updates/Reminders
+**Information Updates/Reminders**
 
 =============================
 *	The next 6-8 weeks, we are going to work on a project.
@@ -10,7 +10,7 @@ Information Updates/Reminders
 
 *	Everyone should be able to use git, github wiki’s, Trello, Slack.
 
-Decisions Needed
+**Decisions Needed**
 
 ================
 
@@ -19,7 +19,7 @@ Decisions Needed
 *	Decision about the tools/frameworks (for implementation purposes) that the team will use in the project.
 
 
-General Items
+**General Items**
 
 =============
 
