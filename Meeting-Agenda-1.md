@@ -31,8 +31,8 @@ Date/Location: 09-July-2019 at 4.30PM in Study Hall
 
 *	Need github wiki pages to document project details.
 
-*	Allocate two team members to check coding standards. They should come up with at-least 2 coding standards.
+*	Allocate two team members to check **coding standards**. They should come up with at-least 2 coding standards.
 
-*	Allocate one/two team members to check unit testing tool(s). They should come up with at-least 2/3 tools (with advantages and disadvantages) for unit testing.
+*	Allocate one/two team members to check **unit testing tool(s)**. They should come up with at-least 2/3 tools (with advantages and disadvantages) for unit testing.
 
-*	Everyone should study about git merge conflict issue.
+*	Everyone should study about **git merge conflict** issue.
