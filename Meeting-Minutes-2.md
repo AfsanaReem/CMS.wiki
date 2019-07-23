@@ -5,21 +5,17 @@ End Time: 5.50
 
 Decisions
 =========
-* [List of decisions, such as what the team will do.]
-* [Ideally linked to a task or reference document]
-* [Decisions often require actions as well, i.e. update process document]
-* ...
+* We have drawn the UI.
+* We have decided to use the Camel Casing for out project.
+* We have decided to use the JUnit testing tool for our project.
 
 Actions
 =======
-* [This is the main list that we need]
-* [Each action has Target Date, Personal(s), action outcome]
-* ...
-
-Action	Allocated team member(s)	deadline
-Action-1	JN	27/06/2019
-Action-2	RC	30/06/2019
-Action-3	JN, RC, AN	02/07/2019
-…..	…..	…..
-…..	…..	…..
+    Action-----Allocated team member(s)-----deadline
+1. UML Diagram-----AR,FR,SR-----12/07/19
+2. Use Case Diagram-----AR,SR,FR-----12/07/19
+3. ER Diagram-----AR,FR,SR-----13/07/19
+4. Database Schema-----AR,FR,SR-----12/07/19
+5. Class Diagram-----AR,SR,FR-----12/07/19
+6. Sequence Diagram-----AR,SR,FR-----12/07/19
 
