@@ -15,9 +15,5 @@ Decisions
 Actions
 =======
     Action-----Allocated team member(s)-----deadline
-1. UML Diagram-----AR,FR,SR-----12/07/19
-2. Use Case Diagram-----AR,SR,FR-----12/07/19
-3. ER Diagram-----AR,FR,SR-----13/07/19
-4. Database Schema-----AR,FR,SR-----12/07/19
-5. Class Diagram-----AR,SR,FR-----12/07/19
-6. Sequence Diagram-----AR,SR,FR-----12/07/19
+1. Coding standards-----FR,AR-----12/07/19
+2. Unit Testing Tools-----FR,AR-----12/07/19
