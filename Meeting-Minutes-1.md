@@ -5,17 +5,19 @@
 
 Decisions
 =========
-* [List of decisions, such as what the team will do.]
-* [Ideally linked to a task or reference document]
-* [Decisions often require actions as well, i.e. update process document]
+* Programming Language : Java
+* Programming Tools : Eclipse or Intelij IDEA CE
+* Application Development : Android Studio
+* To Track : Github, Gitwiki, Gitcommit
+* For discussion : Trello, Slack.
 
 
 Actions
 =======
-* [This is the main list that we need]
-* [Each action has Target Date, Personal(s), action outcome]
-
-
-Action|	Allocated team member(s)	deadline
-***
-
+    Action-----Allocated team member(s)-----deadline
+1. UML Diagram-----AR,FR,SR-----12/07/19
+2. Use Case Diagram-----AR,SR,FR-----12/07/19
+3. ER Diagram-----AR,FR,SR-----13/07/19
+4. Database Schema-----AR,FR,SR-----12/07/19
+5. Class Diagram-----AR,SR,FR-----12/07/19
+6. Sequence Diagram-----AR,SR,FR-----12/07/19
