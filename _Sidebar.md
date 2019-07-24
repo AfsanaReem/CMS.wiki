@@ -3,6 +3,7 @@
 * [SDS](https://github.com/AfsanaReem/CMS-Campus-Management-System/wiki/SDS)
 * [SRS](https://github.com/AfsanaReem/CMS-Campus-Management-System/wiki/SRS)
 * [User Stories](https://github.com/AfsanaReem/CMS-Campus-Management-System/wiki/User-Story)
+* [User Interfaces](https://github.com/AfsanaReem/CMS-Campus-Management-System/wiki/User-Interface)
 ##  Meeting Agendas
 * [Meeting Agenda 1](https://github.com/AfsanaReem/CMS-Campus-Management-System/wiki/Meeting-Agenda-1)
 * [Meeting Agenda 2](https://github.com/AfsanaReem/CMS-Campus-Management-System/wiki/Meeting-Agenda-2)
