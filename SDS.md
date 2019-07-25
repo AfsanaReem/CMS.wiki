@@ -1,1 +1,5 @@
-SDS
+* [UML Use Case Diagram](https://raw.githubusercontent.com/AfsanaReem/CMS-Campus-Management-System/master/Images/UML-Use%20Case%20DIagram.jpg)
+* [UML Use Case Diagram Sample](https://raw.githubusercontent.com/AfsanaReem/CMS-Campus-Management-System/master/Images/CMS.png)
+* [Sequencial Diagram](https://raw.githubusercontent.com/AfsanaReem/CMS-Campus-Management-System/master/Images/Sequencial%20Diagram.jpg)
+* [ER Diagram](https://raw.githubusercontent.com/AfsanaReem/CMS-Campus-Management-System/master/Images/ER%20Diagram.jpg)
+* [Class Diagram](https://raw.githubusercontent.com/AfsanaReem/CMS-Campus-Management-System/master/Images/Class%20Diagram.jpg)
