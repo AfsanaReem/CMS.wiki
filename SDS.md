@@ -3,3 +3,4 @@
 * [Sequencial Diagram](https://raw.githubusercontent.com/AfsanaReem/CMS-Campus-Management-System/master/Images/Sequencial%20Diagram.jpg)
 * [ER Diagram](https://raw.githubusercontent.com/AfsanaReem/CMS-Campus-Management-System/master/Images/ER%20Diagram.jpg)
 * [Class Diagram](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/src/pdf/SDS/Class%20Diagam%20(using%20Tools).pdf)
+* [SDS document](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/Images/SDS.DOCX)
