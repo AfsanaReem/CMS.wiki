@@ -1,5 +1,6 @@
 * [UML Use Case Diagram](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/documents/img/SDS/UML%20Diagarm/CMS%20UML-Use%20Case%20Diagram%20using%20tools.jpg)
 * [UML Use Case Diagram Sample](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/documents/img/SDS/UML%20Diagarm/CMS.png)
+* [Schema](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/documents/img/SDS/Schema/Schema.png)
 * [Sequencial Diagram](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/documents/img/SDS/Sequence%20Diagram/Sequence1.png)
 * [ER Diagram](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/documents/img/SDS/ER%20Diagram/ER%20Diagram%20using%20tools.jpg)
 * [Class Diagram](https://github.com/AfsanaReem/CMS-Campus-Management-System/blob/master/documents/img/SDS/Class%20Diagram/Class%20Diagam%20(using%20Tools).jpg)
